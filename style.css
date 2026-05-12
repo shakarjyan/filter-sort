@@ -1,0 +1,14 @@
+#students-container {
+    display: flex;
+    gap: 12px;
+}
+
+.card {
+    border: 1px solid black;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
